@@ -1,0 +1,126 @@
+\documentclass[lang=cn,newtx,14pt,scheme=chinese]{elegantbook}
+
+\title{算法信息论}
+\subtitle{南极滑稽译本}
+
+\author{Gregory J. Chaitin}
+\date{\today}
+\version{0.0.1}
+\bioinfo{译者}{南极滑稽}
+
+
+\setcounter{tocdepth}{3}
+
+\logo{logo-blue.png}
+\cover{cover.jpg}
+
+% 本文档命令
+\usepackage{array}
+\newcommand{\ccr}[1]{\makecell{{\color{#1}\rule{1cm}{1cm}}}}
+
+% 修改标题页的橙色带
+\definecolor{customcolor}{RGB}{32,178,170}
+\colorlet{coverlinecolor}{customcolor}
+\usepackage{cprotect}
+
+\addbibresource[location=local]{reference.bib} % 参考文献，不要删除
+
+\begin{document}
+
+\maketitle
+\frontmatter
+
+\tableofcontents
+
+\mainmatter
+
+
+
+% --- 第1章 ---
+\chapter{导言}
+
+\input{chapter1/introduction.tex}
+
+% --- 第2章 ---
+\chapter{寄存器机}
+
+\section{引言}
+\section{模 2 帕斯卡三角}
+\section{LISP 寄存器机}
+\section{算术化中使用的变量}
+\section{算术化示例}
+\section{一个完整的算术化示例}
+\section{$\Rightarrow$ 的展开} 
+
+\section{方程左端}
+\section{方程右端}
+
+% --- 第3章 ---
+\chapter{一个纯 LISP 版本}
+
+\section{引言}
+\section{LISP 的定义}
+\section{示例}
+\section{LISP 中的 LISP I}
+\section{LISP 中的 LISP II}
+\section{LISP 中的 LISP III}
+
+% --- 第4章 ---
+\chapter{LISP 解释器 EVAL}
+
+\section{寄存器机伪指令}
+\section{寄存器机语言中的 EVAL}
+\section{EVAL 的算术化}
+\section{方程左端的开始}
+\section{方程右端的结束}
+
+% --- 第5章 ---
+\chapter{概念发展}
+
+\section{基于 LISP 表达式的复杂度}
+\section{基于二进制程序的复杂度}
+\section{自定界二进制程序}
+\section{LISP 中的 $\Omega$} 
+% 注意：这里使用了希腊字母 \Omega
+
+% --- 第6章 ---
+\chapter{程序大小}
+
+\section{引言}
+\section{定义}
+\section{基本恒等式}
+\section{随机字符串}
+
+% --- 第7章 ---
+\chapter{随机性}
+
+\section{引言}
+\section{随机实数}
+
+% --- 第8章 ---
+\chapter{不完备性}
+
+\section{信息内容的下界}
+\section{随机实数：第一种方法}
+\section{随机实数：$|\text{公理}|$} 
+% 或者写作：$|\mathrm{Axioms}|$
+\section{随机实数：$H(\text{公理})$} 
+% 或者写作：$H(\mathrm{Axioms})$
+
+% --- 第9章 ---
+\chapter{结论}
+
+% --- 第10章 ---
+% 参考文献通常不加章节号，但如果原书有编号，可以保留 \chapter
+\chapter{参考文献}
+
+% --- 附录 ---
+\appendix
+\chapter{实现注记}
+
+
+
+
+
+
+\end{document}
